@@ -8,6 +8,8 @@
 
 GET POST PUT DELETE
 
+https://www.redhat.com/ko/topics/api/what-is-a-rest-api
+
 REST(RESTful)란 무엇일까요?
 
 REST는 프로토콜이나 표준이 아닌 아키텍처 원칙 세트입니다. API 개발자는 REST를 다양한 방식으로 구현할 수 있습니다.
