@@ -23,3 +23,6 @@ https://velog.io/@wlsdud2194/HTTP-REST-API-란
 3) 확장자를 사용하지 않는다.
 
 4) 밑줄( __ )은 사용하지 않는다.
+
+https://brainbackdoor.tistory.com/53
+
