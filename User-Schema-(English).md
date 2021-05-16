@@ -1,5 +1,6 @@
-|----|----|-----------|---|
+
 |**Name**|**Type**|**Description**|**ETC**|
+|----|----|-----------|---|
 |id|ObjectId|id|Unique|
 |email|String|email address|unique, required, lowercase|
 |password|String|password|required, trim|
