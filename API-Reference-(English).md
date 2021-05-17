@@ -7,4 +7,6 @@
 |/class/:id|PUT|UPDATE a class that matches id|UserID|O|
 |/class/:id|DELETE|DELETE a class that matches id|UserID|O|
 |/user/:id|GET|SELECT a user info that matches id|None|X|
-|/user|POST|CREATE user account|email, password,nickname, birth|
+|/user|POST|CREATE user account|email, password,nickname, birth|X|
+|/user/auth/:id|GET|authenticate user by sending a email that contains ObjectId|None|X|
+||||||
