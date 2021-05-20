@@ -1,7 +1,7 @@
 |URI|METHOD|Description|Parameters|Authentication needed|
 |------------|:------:|-----------|----------|:-----:|
 |/class|GET|SELECT all classes|None|x|
-|/class|POST|MAKE a class|name, teacher, point, classType|O|
+|/class|POST|MAKE a class|name, point, classType|O|
 |/class/:id|GET|SELECT class that matches id|None|X|
 |/class/:id|POST|TAKE a class that matches id|UserID|O|
 |/class/:id|PUT|UPDATE a class that matches id|UserID|O|
