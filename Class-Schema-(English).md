@@ -1,7 +1,7 @@
 |**Name**|**Type**|**Description**|**ETC**|
 |--------|--------|---------------|-------|
 |id|ObjectId|id||
-|name|String|class name|required|
+|name|String|class name|required, unique|
 |created|Date|createdTime|default:Now|
 |teacher|ObjectId|teacher's id|ref:"UserSchema"|
 |listener|Array[ObjectId]|listener's array||
