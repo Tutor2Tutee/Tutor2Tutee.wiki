@@ -1,7 +1,7 @@
 Welcome to the Tutor2Tutee-Advanced wiki!
 
 Tutor 2 Tutee contains 4 class types
-1. recorded video
+1. Recorded Video
 2. Question and Answer
 3. Offline real-time meeting
 4. online real-time meeting
