@@ -7,5 +7,5 @@ Tutor 2 Tutee contains 4 class types
 4. [Online real-time meeting](https://github.com/jinwoo1225/Tutor2Tutee-Advanced/wiki/Class-Type-:-Online-Real-Time-Meeting)
 
 and currently having a 2 features
-1. Attedance Checking System
-2. Tutor Rating System
+1. [Attedance Checking System](https://github.com/jinwoo1225/Tutor2Tutee-Advanced/wiki/Feature-:-Attendance-Checking-System)
+2. [Tutor Rating System]()
